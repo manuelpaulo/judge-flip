@@ -1,0 +1,20 @@
+{
+  "name": "judge-flip",
+  "version": "0.1.0",
+  "description": "Counterfactual evidence audit for LLM judges: delete or swap the decisive evidence (the verdict should change), pad or reorder (it should not). Reports sensitivity and invariance next to base accuracy. Implements EvidenceFlip (arXiv:2612.06967).",
+  "author": {
+    "name": "manuelpaulo"
+  },
+  "homepage": "https://github.com/manuelpaulo/judge-flip",
+  "repository": "https://github.com/manuelpaulo/judge-flip",
+  "license": "MIT",
+  "keywords": [
+    "llm-as-a-judge",
+    "evaluation",
+    "counterfactual",
+    "fact-checking",
+    "agent-skills",
+    "claude-code"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

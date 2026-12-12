@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper it implements."
+title: "judge-flip"
+authors:
+  - name: "manuelpaulo"
+repository-code: "https://github.com/manuelpaulo/judge-flip"
+license: MIT
+preferred-citation:
+  type: article
+  title: "EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital Forensics"
+  authors:
+    - family-names: Mahboubi
+      given-names: Arash
+    - family-names: Wang
+      given-names: Yue
+    - family-names: Zhang
+      given-names: Duoyi
+    - family-names: Camtepe
+      given-names: Seyit
+  journal: "arXiv preprint arXiv:2612.06967"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.06967"

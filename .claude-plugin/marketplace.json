@@ -1,0 +1,14 @@
+{
+  "name": "judge-flip",
+  "owner": {
+    "name": "manuelpaulo"
+  },
+  "description": "Does your LLM judge follow the evidence? (arXiv:2612.06967)",
+  "plugins": [
+    {
+      "name": "judge-flip",
+      "source": "./",
+      "description": "Counterfactual audit for LLM judges."
+    }
+  ]
+}
