@@ -6,6 +6,33 @@
 
 **Your LLM judge scores 100%. Swap the decisive evidence and it still gives the old verdict. A counterfactual audit for LLM judges.**
 
+## In plain words
+
+**The problem.** AI models are now used as judges: they read evidence and
+decide whether a claim is true, whether an answer is good, whether a report
+is supported. We trust them because they score well on test sets.
+
+**Why it matters.** A high score does not prove the judge is reading the
+evidence. It may be answering from what it already believes. Then, when the
+evidence says something unusual, the judge ignores it, and nobody notices
+because the overall score still looks great.
+
+**What this repo does.** It tests a judge the way you would test a person:
+change the key piece of evidence and see whether the verdict changes with it,
+and add irrelevant sentences and check that it doesn't. A judge that reads
+the evidence must pass both.
+
+**What we saw.** Claude Haiku got 35 of 36 normal cases right, but failed a
+third of the items once the evidence was altered. Told the Eiffel Tower is in
+Berlin by the evidence, it still answered from memory; a couple of irrelevant
+sentences were enough to flip a simple comparison.
+
+**Who it is for.** Anyone who uses an AI model to grade, fact-check or
+review, and wants to know whether it follows the evidence or its own beliefs.
+It does not fix the judge; it shows where it fails.
+
+## For developers
+
 *EvidenceFlip: Counterfactual Evidence Audits for LLM Judges in Digital
 Forensics* (Mahboubi, Wang, Zhang and Camtepe,
 [arXiv:2612.06967](https://arxiv.org/abs/2612.06967)) showed that a judge's
